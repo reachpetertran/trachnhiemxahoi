@@ -45,6 +45,16 @@ html[data-theme="dark"] .sach .nhan{color:#12161c}
 .sach-sos{list-style:none;padding:0}
 .sach-sos li{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:10px 14px;margin:8px 0;font-family:var(--ui)}
 .sach-sos a{font-size:1.3rem;font-weight:800;color:var(--no);text-decoration:none}
+/* Giao diện Nền (14/12/2026) */
+.sach-hd{border:var(--vien) solid var(--c-line);border-radius:var(--bo);box-shadow:0 var(--bong) 0 var(--c-line)}
+.sach-hd h1{font-family:var(--f-title)}
+.sach-tabs{background:var(--c-ground)}
+.sach-tabs button{border:var(--vien) solid var(--c-line);background:var(--c-surface);color:var(--c-ink);box-shadow:0 3px 0 var(--c-line);font-family:var(--f-title);font-weight:800}
+.sach-tabs button[aria-selected="true"]{background:var(--c-accent);color:var(--navy-900)}
+html[data-theme="dark"] .sach-tabs button[aria-selected="true"]{color:var(--navy-900)}
+.sach-fig img{border:var(--vien) solid var(--c-line)}
+.sach .goi,.sach-sos li{background:var(--c-surface);border:var(--vien) solid var(--c-line);border-radius:var(--bo)}
+.sach ul.check li::before{border-color:var(--c-line)}
 """
 
 PAGE = """<!doctype html>
